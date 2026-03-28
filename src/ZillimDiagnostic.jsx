@@ -1099,7 +1099,7 @@ export default function ZillimDiagnostic() {
               <button
                 onClick={() =>
                   window.open(
-                    "https://wa.me/255123456789?text=I%20just%20took%20the%20Zillim%20Business%20Systems%20Diagnostic.%20I%20want%20to%20learn%20more.",
+                    "https://wa.me/255760962379?text=I%20just%20took%20the%20Zillim%20Business%20Systems%20Diagnostic.%20I%20want%20to%20learn%20more.",
                     "_blank"
                   )
                 }
